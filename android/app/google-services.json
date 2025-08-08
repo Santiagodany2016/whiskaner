@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "333360210773",
+    "project_id": "whiskaner-ecdab",
+    "storage_bucket": "whiskaner-ecdab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333360210773:android:a0f1241c5f2decf6ca85dc",
+        "android_client_info": {
+          "package_name": "Whiskaner_2025.pr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOTqpN0uEPUNFow0RuUAq1xNd96hlhPG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:333360210773:android:7250c3854b49c415ca85dc",
+        "android_client_info": {
+          "package_name": "com.mycompany.googleedtechai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCOTqpN0uEPUNFow0RuUAq1xNd96hlhPG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
